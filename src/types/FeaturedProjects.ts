@@ -50,5 +50,21 @@ export const projectData: ProjectArticle[] = [
     challenge: "The biggest challenge was ensuring that the application was both visually appealing and highly functional. I had to balance the need for a sophisticated design with the technical requirements of building a robust and scalable application. Additionally, integrating with the backend API and handling complex data structures was a significant hurdle. I also had to ensure that the application was responsive and provided a seamless user experience across all devices.",
     solution: "I focused on creating a clean and elegant design that aligned with the brand's identity while also implementing best practices for React development. I utilized React Router for dynamic routing and worked closely with the backend team to ensure smooth integration with the API. I also implemented responsive design techniques to ensure the application looked great on all screen sizes.",
     technologies: ["Vite", "React", "TypeScript", "Tailwind CSS", "REST API", "Figma"]
+  },
+  {
+    id: "4",
+    title: " CSS Frameworks - FED2",
+    description: "Rizz zone is a modern social media platform designed for users to share their thoughts, photos, and videos with friends and followers. The platform features a clean and intuitive interface, allowing users to easily navigate through their feed, post updates, and interact with others.",
+    imageUrl: "../RizzZone.png",
+    imageAlt: "Placeholder image for the Rizz Zone project",
+    LiveUrl: "https://fed2-js-meratr-saraal-ca.netlify.app/",
+    RepoUrl: "https://github.com/ReZvanYY/FED2-JS-MeratR-SaraAl/tree/Merat-R-CSS-Workflow-FED2",
+    client: "Noroff",
+    year: "2025",
+    caption: "Modern social media platform for sharing thoughts and content.",
+    overview: "This project was an opportunity to explore the capabilities of modern CSS frameworks in creating a dynamic and engaging user interface. I focused on implementing a responsive design that adapts to different screen sizes while maintaining a consistent and visually appealing aesthetic.",
+    challenge: "The main challenge was ensuring that the application was both visually appealing and highly functional. I had to balance the need for a sophisticated design with the technical requirements of building a robust and scalable application. Additionally, integrating with the backend API and handling complex data structures was a significant hurdle.",
+    solution: "I utilized modern CSS frameworks to create a clean and intuitive user interface that provided a seamless user experience. I implemented responsive design techniques to ensure the application looked great on all screen sizes and worked closely with the backend team to ensure smooth integration with the API.",
+    technologies: ["JavaScript", "Tailwind CSS", "REST API"]
   }
 ];
